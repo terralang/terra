@@ -5,8 +5,6 @@ Home Page: https://terralang.org
 
 Community: https://terralang.zulipchat.com
 
-Replit: https://replit.com/@terralang/terra
-
 Build Status:
 [![Build Status](https://github.com/terralang/terra/workflows/CI/badge.svg)](https://github.com/terralang/terra/actions)
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/terralang/terra?branch=master&svg=true)](https://ci.appveyor.com/project/terralang/terra/branch/master)
@@ -16,11 +14,6 @@ Terra is a new low-level system programming language that is designed to interop
 Furthermore, you can use Lua to meta-program Terra code. The Lua meta-program handles details like conditional compilation, namespaces, and templating in Terra code that are normally special constructs in low-level languages. This coupling additionally enables more powerful features like function specialization, lisp-style macros, and manually controlled JIT compilation. Since Terra's compiler is also available at runtime, it makes it easy for libraries or embedded languages to generate low-level code dynamically.
 
 This guide serves as an introduction for programming in Terra. A general understanding of the Lua language is very helpful, but not strictly required.
-
-Run Terra in Your Browser via Replit
-====================================
-
-The fastest way to try Terra is via [Replit](https://replit.com/@terralang/terra). You can run Terra in your browser without needing to install anything. Once you get a feel for the language, you can use the instructions below to install Terra on your computer.
 
 Installing Terra
 ================
